@@ -1,0 +1,180 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: linear-gradient(135deg, #bde0fe, #eaf6ff);
+    color: #315b80;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.container {
+    max-width: 750px;
+    margin: auto;
+    background: white;
+    padding: 40px 25px;
+    border-radius: 30px;
+    box-shadow: 0 10px 30px rgba(45, 105, 155, 0.15);
+}
+
+.snoopy {
+    font-size: 75px;
+    margin-bottom: 15px;
+    animation: bounce 2s infinite;
+}
+
+h3 {
+    color: #5b9bd5;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 42px;
+    color: #2874a6;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.heart {
+    font-size: 65px;
+    margin: 20px;
+    animation: heartbeat 1s infinite;
+}
+
+button {
+    background: #5dade2;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2874a6;
+    transform: scale(1.05);
+}
+
+.letter {
+    display: none;
+    background: #eaf6ff;
+    padding: 25px;
+    margin: 30px 0;
+    border-radius: 20px;
+    text-align: left;
+    line-height: 1.9;
+    animation: fadeIn 1s;
+}
+
+.letter h2 {
+    color: #2874a6;
+    margin-bottom: 15px;
+}
+
+.letter p {
+    margin-bottom: 15px;
+}
+
+.letter h3 {
+    margin-top: 15px;
+}
+
+.signature {
+    text-align: right;
+    color: #2874a6;
+    font-weight: bold;
+}
+
+.reasons {
+    margin-top: 45px;
+}
+
+.reasons h2, .promise h2 {
+    color: #2874a6;
+    margin-bottom: 20px;
+}
+
+.reason {
+    background: #dceeff;
+    padding: 15px;
+    margin: 12px 0;
+    border-radius: 15px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.reason:hover {
+    transform: translateY(-4px);
+    background: #c3e3ff;
+}
+
+.promise {
+    background: #eaf6ff;
+    padding: 30px;
+    border-radius: 20px;
+    margin-top: 40px;
+    line-height: 1.8;
+}
+
+.forever {
+    font-size: 35px;
+    color: #5dade2;
+    margin-top: 15px;
+}
+
+#surprise {
+    color: #2874a6;
+    margin: 15px;
+}
+
+footer {
+    margin-top: 40px;
+    color: #5b9bd5;
+    font-weight: bold;
+    line-height: 2;
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 32px;
+    }
+
+    .container {
+        padding: 30px 18px;
+    }
+
+    .forever {
+        font-size: 27px;
+    }
+}
